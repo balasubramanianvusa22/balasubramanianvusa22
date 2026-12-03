@@ -27,6 +27,12 @@ Rebuilt finance executive and upsell dashboard logic as dbt models with formula-
 **Automated commissions engine** (Safe Streets USA)
 Turned a biweekly, ~8-hour manual commissions and payables process for four programs into minutes using Claude Code skills. Validated by rebuilding past paid periods to an exact match.
 
+**Unit-economics workbook for Finance** (Safe Streets USA)
+A self-refreshing workbook showing per-account cost and revenue across retention, collections, service and payables, with reconciliation and account-trace sheets so Finance can check every number before sign-off.
+
+**UAT that business testers can actually run** (Safe Streets USA)
+Testers without warehouse access couldn't sign off on SQL in ticket comments. Replaced it with workbooks pre-filled from the dashboards, proved the approach by hand on one ticket, then packaged it as a reusable Claude Code skill.
+
 **Delinquency cure-probability model** (Safe Streets USA)
 Predicts which past-due accounts will cure, by aging bucket (31–60, 61–90, 91–120 days). XGBoost and LightGBM performed best (AUC ≈ 0.87 on 31–60). Scores map to outreach tiers for the Revenue Retention team. Built in Snowflake notebooks; presented to Finance leadership.
 
