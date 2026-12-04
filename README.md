@@ -19,10 +19,10 @@ Sources and staging are done for all eight tables. Next: tests, marts, and an or
 ## Selected work
 
 **Reporting-layer migration** (Safe Streets USA)
-Moved ~50 reporting objects off a stale CRM replica in staged waves, each with a backup and rollback script. Retired ~26 unused objects based on 13 months of access history, and listed source defects for the data engineering fix.
+Moved ~40 reporting objects off a stalled CRM replica in approved batches, archiving every definition first. Retired 30 dead, duplicate or superseded objects (17 with no use in 13 months of access history), removed a ~$379K management-payables double count, and listed source defects for the data engineering fix.
 
 **Legacy dashboards rebuilt as tested dbt models** (Safe Streets USA)
-Rebuilt finance executive and upsell dashboard logic as dbt models with formula-level parity checks against production, and redeployed the upsell dashboard on a new web BI layer. The checks found a budget bug double-counting part of the year, duplicate billing on rescheduled work, a hidden filter, "net" funding that was actually gross, and a billing table frozen since a pipeline failure.
+Rebuilt finance executive and upsell dashboard logic as dbt models with formula-level parity checks against production (491K rows, zero differences), redeployed the upsell dashboard on a new web BI layer, and consolidated 18 finance tabs into one leadership page that matched all 909 legacy values. The checks found a budget bug double-counting part of the year, duplicate billing on rescheduled work, a hidden filter, "net" funding that was actually gross, and a billing table frozen since a pipeline failure.
 
 **Automated commissions engine** (Safe Streets USA)
 Turned a biweekly, ~8-hour manual commissions and payables process for four programs into minutes using Claude Code skills. Validated by rebuilding past paid periods to an exact match.
