@@ -40,10 +40,10 @@ Predicts which past-due accounts will cure, by aging bucket (31–60, 61–90, 9
 Reconciliation logic that flagged missed collection opportunities on at-risk accounts (~$120K collected by the Revenue Retention team). Invoice-aging model across orders, invoices, payments, credits and refunds. Rebuilt a 1,580-line legacy chargeback query into two lean Snowflake models.
 
 **Cloud ETL and alerting** (Outset Medical, Data Engineering Intern, 2023)
-AWS Glue and Step Functions pipelines, Lambda validation, SNS alerting, and an Athena layer of modular views.
+Built and optimized daily AWS Glue jobs moving customer, order and sales data from S3 into the warehouse, with transformations in Spark SQL, inside a Step Functions pipeline with Lambda validation and SNS alerts. Migrated 11 PostgreSQL scripts to modular Athena views for the QuickSight BI layer, and piloted Apache Airflow, which the team then adopted.
 
 **Retail data warehouse** (LTI Mindtree, Data Engineer, 2019–2022)
-Azure Data Factory, SSIS and SQL Server pipelines for a retail and inventory warehouse processing 1 TB+ batches.
+Azure Data Factory, SSIS and SQL Server pipelines integrating 46 source data streams into a retail and inventory warehouse, processing 1 TB+ per batch. Wrote the SQL that resolved multi-level bill-of-materials hierarchies for reporting, and tuned the data marts behind executive dashboards.
 
 ---
 
